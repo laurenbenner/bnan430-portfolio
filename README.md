@@ -106,7 +106,7 @@ BNAN 430 - Completed on Nov 21, 2026
 
 Rebranded a public IMDb dashboard, then built a brief for Alicia Grant, Manager of Advertiser Partnerships: deciding whether to launch a family-friendly option for brands that avoid R-rated content.
 
-https://public.tableau.com:9443/views/IMDbBrandStandardApplication-LaurenBenner/DataMoviesIMDBDashboard?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+(https://public.tableau.com/app/profile/lauren.benner/viz/IMDbBrandStandardApplication-LaurenBenner/DataMoviesIMDBDashboard)
 
 One thing I'd change: I'd check the size of each group before choosing a chart. Seeing that family-friendly movies were only 40% of rated releases is what led to my strongest finding, and I found it late. 
 
