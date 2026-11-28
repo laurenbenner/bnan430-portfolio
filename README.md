@@ -14,7 +14,7 @@ If I did this project again, I'd pair profit margin with total dollar impact on 
 BNAN 430 - Completed on Sept 15, 2026
 
 Where is Southwest Office Solutions losing the most money on its accounts, and which single change should be funded to fix it?
-https://public.tableau.com/views/SouthwestOfficeSolutions_PT2_LaurenBenner/AccountPortfolioDashboard?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+https://public.tableau.com/views/SouthwestOfficeSolutionsAccountDataAnalysisFY26/AppliedChart?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 
 If I did this project again, I would check how many distinct values a field has before building a chart with it. I would have saved myself time if I had checked to ensure the chart I was attempting to build was original and couldn't be found elsewhere in the data. 
 
