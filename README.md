@@ -32,7 +32,7 @@ BNAN 430 - Completed on Sept 29, 2026
 
 In flex 4, I calculated the average cost to serve % by dividing each account's total cost to serve by it's total sales revenue. In power BI, I would build it as a measure because the percentage aspect has to be recalculated from whatever the reader filters to. If I built it as a column, a wrong answer would appear when filters were adjusted based on region, customer tier, quarter, etc. For Anita or Marcus, the number living in the model allows them to click on a region or customer and see its cost to serve right away, without waiting for me to build a new version of the spreadsheet. The number also updates on its own when the data refreshes, so they won't ever make decisions from expired data.
 
-https://public.tableau.com/views/LaurenBenner_PowerBI1/PowerBIStory?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+https://public.tableau.com/views/PowerBITrainingsandCertificates/PowerBIStory?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 
 **Data Visualization in Power BI**
 
@@ -46,7 +46,7 @@ Additionally, in Flex 4, my bar chart of cost-to-serve by tier showed Marcus Rey
 In the future, I'd use Excel when users need to change the inputs themselves, Tableau for exploring new data and viewing one-time decisions, and Power BI for reports people rely on weekly. This is because shared measures and automatic refreshes keep everyone on the same numbers. 
 My honest gap is that I've never published to Power BI Service or maintained a report that others depend on. To close this gap, I'd publish my Flex 3 rebuild to Power BI Service, set a scheduled refresh, and fix any issues that appear.
 
-https://public.tableau.com/views/LaurenBenner_PowerBI1/PowerBIStory?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+https://public.tableau.com/views/PowerBITrainingsandCertificates/PowerBIStory?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 
 **Advancing in Excel and Tableau Part 3**
 
