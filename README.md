@@ -75,7 +75,7 @@ _DataCamp Power BI: Introduction to Power BI, DAX in Power BI, Data Visualizatio
 
 _Adobe Trainings and Badges:_ [Adobe folder](https://github.com/laurenbenner/bnan430-portfolio/tree/main/adobe)
 
-**How I Use AI**
+## How I Use AI
 
 I use AI to brainstorm chart options, check my formulas within calculated fields, and tighten the wording of my write-ups. I don't rely on it for the numbers or the final recommendation, as I check every figure against the source data and make the call myself. [See my AI work here.](https://github.com/laurenbenner/bnan430-portfolio/tree/main/ai)
 
