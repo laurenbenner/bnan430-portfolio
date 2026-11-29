@@ -52,16 +52,17 @@ Built with: Tableau, Excel
 
 ## More Work
 
-_Southwest Office Solutions Margin Recovery: Which single product subcategory should Southwest Office Solutions commit its one-time margin recovery plan to._
+**Southwest Office Solutions Margin Recovery: Which single product subcategory should Southwest Office Solutions commit its one-time margin recovery plan to.**
+
 [Dashboard](https://public.tableau.com/views/SouthwestOfficeSolutions_MarginAnalysis_LaurenBenner/ExploratoryDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
-_Adobe Express Work Sample: Infographic recommending Bear Down Bank replace 440 cards early._
+**Adobe Express Work Sample: Infographic recommending Bear Down Bank replace 440 cards early.**
 
 [PDF](https://github.com/laurenbenner/bnan430-portfolio/blob/main/adobe/benner-data-storytelling.pdf)
 
 [Adobe Express](https://new.express.adobe.com/publishedV2/urn:aaid:sc:VA6C2:452978ad-f2e7-5f63-a795-3b158f247238?promoid=Y69SGM5H&sdid=C4SZ2FYJ&mv=other)
 
-_Adobe Express Product Pitch: Pitch deck for the $3,520 batch and a six-week first phase._
+**Adobe Express Product Pitch: Pitch deck for the $3,520 batch and a six-week first phase.**
 
 [PDF](https://github.com/laurenbenner/bnan430-portfolio/blob/main/adobe/benner-product-pitch.pdf)
 
@@ -69,11 +70,11 @@ _Adobe Express Product Pitch: Pitch deck for the $3,520 batch and a six-week fir
 
 ## Training and Credentials
 
-_DataCamp Power BI: Introduction to Power BI, DAX in Power BI, Data Visualization in Power BI._
+**DataCamp Power BI: Introduction to Power BI, DAX in Power BI, Data Visualization in Power BI.**
 
 [Power BI story](https://public.tableau.com:9443/views/PowerBITrainingsandCertificates/PowerBIStory?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
-_Adobe Trainings and Badges:_ [Adobe folder](https://github.com/laurenbenner/bnan430-portfolio/tree/main/adobe)
+**Adobe Trainings and Badges:** [Adobe folder](https://github.com/laurenbenner/bnan430-portfolio/tree/main/adobe)
 
 ## How I Use AI
 
