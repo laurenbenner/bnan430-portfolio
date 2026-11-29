@@ -71,3 +71,8 @@ https://new.express.adobe.com/publishedV2/urn:aaid:sc:VA6C2:082de78d-55f2-5f69-9
 _DataCamp Power BI: Introduction to Power BI, DAX in Power BI, Data Visualization in Power BI._
 
 https://public.tableau.com:9443/views/PowerBITrainingsandCertificates/PowerBIStory?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+
+**How I Use AI**
+
+I use AI to brainstorm chart options, check my formulas within calculated fields, and tighten the wording of my write-ups. I don't rely on it for the numbers or the final recommendation, as I check every figure against the source data and make the call myself. 
+
