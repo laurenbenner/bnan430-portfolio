@@ -51,6 +51,7 @@ https://public.tableau.com/app/profile/lauren.benner/viz/IMDbBrandStandardApplic
 **More Work**
 
 _Southwest Office Solutions: Which single product subcategory should Southwest Office Solutions commit its one-time   margin recovery plan to, and what evidence justifies that choice?_
+  
   https://public.tableau.com/views/SouthwestOfficeSolutions_MarginAnalysis_LaurenBenner/ExploratoryDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 
 _Adobe Express Work Sample: Infographic recommending Bear Down Bank replace 440 cards early._
