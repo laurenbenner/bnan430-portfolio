@@ -1,4 +1,4 @@
-**Lauren Benner - Data & Technology Consulting Portfolio**
+# Lauren Benner - Data & Technology Consulting Portfolio
 
 About Me
 
@@ -6,17 +6,19 @@ About Me
 
 I'm a senior at the University of Arizona, double majoring in Finance and Business Analytics, and I'm joining Protiviti full-time in their technology consulting practice. I appreciate pulling insights from business data and turning it into a clear recommendation for someone to act on. This portfolio shows work in Tableau, Power BI, Excel, and Adobe Express.
 
-**Featured Work**
+[Tableau Public](https://public.tableau.com/app/profile/lauren.benner) | [LinkedIn](www.linkedin.com/in/lauren-benner223)
 
-**Automate manual work on self-serve accounts, as Self-Serve currently costs 21.5% of revenue to serve.**
+## Featured Work 
+
+**Automate manual work on self-serve accounts: Self-Serve currently costs 21.5% of revenue to serve.**
 
 Client: Southwest Office Solutions.   For: Marcus Reyes, VP of Sales.   Decision: Which product subcategory to target with a margin recovery plan.
 
-Recommendation: Automate manual work on self-serve accounts, bringing down cost and increasing overall net contribution. 
+Recommendation: Automate manual work on self-serve accounts to reduce costs and increase overall net contribution. 
 
 Built with: Tableau, Excel
 
-https://public.tableau.com/views/SouthwestOfficeSolutionsAccountDataAnalysisFY26/AppliedChart?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/views/SouthwestOfficeSolutionsAccountDataAnalysisFY26/AppliedChart?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 **Replace 440 non-contactless cards early: $3,520 to get ahead of the renewal wave**
 
@@ -26,7 +28,7 @@ Recommendation: Replace 440 cards early for $3,520, and let the 1,253 cards rene
 
 Built with: Tableau, Excel
 
-https://public.tableau.com/views/BearDownBankContactlessCardReadiness/ExploratoryDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/views/BearDownBankContactlessCardReadiness/ExploratoryDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 **Pilot Reward Pre-Approval to existing customers in CO, NV, TX, UT, and NM: 44% of customers qualify.**
 
@@ -36,7 +38,7 @@ Recommendation: Send pilot Wildcat Rewards to existing customers in CO, NV, TX, 
 
 Built with: Tableau, Excel
 
-https://public.tableau.com/views/BearDownBankPre-ApprovalQualification/ExploratoryDashboard?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/views/BearDownBankPre-ApprovalQualification/ExploratoryDashboard?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 **Rebranded a public IMDb dashboard and family-friendly package analysis.**
 
@@ -46,33 +48,34 @@ Recommendation: Launch the family-friendly package: G, PG, and PG-13 movies earn
 
 Built with: Tableau, Excel
 
-https://public.tableau.com/app/profile/lauren.benner/viz/IMDbBrandStandardApplication-LaurenBenner/DataMoviesIMDBDashboard
+[View the intercative dashboard on Tableau Public](https://public.tableau.com/app/profile/lauren.benner/viz/IMDbBrandStandardApplication-LaurenBenner/DataMoviesIMDBDashboard)
 
-**More Work**
+## More Work
 
-_Southwest Office Solutions: Which single product subcategory should Southwest Office Solutions commit its one-time   margin recovery plan to, and what evidence justifies that choice?_
-  
-  https://public.tableau.com/views/SouthwestOfficeSolutions_MarginAnalysis_LaurenBenner/ExploratoryDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+_Southwest Office Solutions Margin Recovery: Which single product subcategory should Southwest Office Solutions commit its one-time margin recovery plan to._
+[Dashboard](https://public.tableau.com/views/SouthwestOfficeSolutions_MarginAnalysis_LaurenBenner/ExploratoryDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 _Adobe Express Work Sample: Infographic recommending Bear Down Bank replace 440 cards early._
 
-https://github.com/laurenbenner/bnan430-portfolio/blob/main/adobe/benner-data-storytelling.pdf
+[PDF](https://github.com/laurenbenner/bnan430-portfolio/blob/main/adobe/benner-data-storytelling.pdf)
 
-https://new.express.adobe.com/publishedV2/urn:aaid:sc:VA6C2:452978ad-f2e7-5f63-a795-3b158f247238?promoid=Y69SGM5H&sdid=C4SZ2FYJ&mv=other
+[Adobe Express](https://new.express.adobe.com/publishedV2/urn:aaid:sc:VA6C2:452978ad-f2e7-5f63-a795-3b158f247238?promoid=Y69SGM5H&sdid=C4SZ2FYJ&mv=other)
 
 _Adobe Express Product Pitch: Pitch deck for the $3,520 batch and a six-week first phase._
 
-https://github.com/laurenbenner/bnan430-portfolio/blob/main/adobe/benner-product-pitch.pdf
+[PDF](https://github.com/laurenbenner/bnan430-portfolio/blob/main/adobe/benner-product-pitch.pdf)
 
-https://new.express.adobe.com/publishedV2/urn:aaid:sc:VA6C2:082de78d-55f2-5f69-94fa-9e87f8daa7b0?promoid=Y69SGM5H&sdid=C4SZ2FYJ&mv=other
+[Adobe Express](https://new.express.adobe.com/publishedV2/urn:aaid:sc:VA6C2:082de78d-55f2-5f69-94fa-9e87f8daa7b0?promoid=Y69SGM5H&sdid=C4SZ2FYJ&mv=other)
 
-**Training and Credentials**
+## Training and Credentials
 
 _DataCamp Power BI: Introduction to Power BI, DAX in Power BI, Data Visualization in Power BI._
 
-https://public.tableau.com:9443/views/PowerBITrainingsandCertificates/PowerBIStory?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+[Power BI story](https://public.tableau.com:9443/views/PowerBITrainingsandCertificates/PowerBIStory?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+
+_Adobe Trainings and Badges:_ [Adobe folder](https://github.com/laurenbenner/bnan430-portfolio/tree/main/adobe)
 
 **How I Use AI**
 
-I use AI to brainstorm chart options, check my formulas within calculated fields, and tighten the wording of my write-ups. I don't rely on it for the numbers or the final recommendation, as I check every figure against the source data and make the call myself. 
+I use AI to brainstorm chart options, check my formulas within calculated fields, and tighten the wording of my write-ups. I don't rely on it for the numbers or the final recommendation, as I check every figure against the source data and make the call myself. [See my AI work here.](https://github.com/laurenbenner/bnan430-portfolio/tree/main/ai)
 
