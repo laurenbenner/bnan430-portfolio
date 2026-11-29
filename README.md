@@ -10,7 +10,7 @@ I'm a senior at the University of Arizona, double majoring in Finance and Busine
 
 ## Featured Work 
 
-**Automate manual work on self-serve accounts: Self-Serve currently costs 21.5% of revenue to serve.**
+### Automate manual work on self-serve accounts: Self-Serve currently costs 21.5% of revenue to serve.
 
 Client: Southwest Office Solutions.   For: Marcus Reyes, VP of Sales.   Decision: Which product subcategory to target with a margin recovery plan.
 
@@ -20,7 +20,7 @@ Built with: Tableau, Excel
 
 [View the interactive dashboard on Tableau Public](https://public.tableau.com/views/SouthwestOfficeSolutionsAccountDataAnalysisFY26/AppliedChart?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
-**Replace 440 non-contactless cards early: $3,520 to get ahead of the renewal wave**
+### Replace 440 non-contactless cards early: $3,520 to get ahead of the renewal wave.
 
 Client: Bear Down Bank.   For: Renee Castillo, Director of Card Operations.   Decision: Which non-contactless cards to replace early, how many, and at what cost.
 
@@ -30,7 +30,7 @@ Built with: Tableau, Excel
 
 [View the interactive dashboard on Tableau Public](https://public.tableau.com/views/BearDownBankContactlessCardReadiness/ExploratoryDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
-**Pilot Reward Pre-Approval to existing customers in CO, NV, TX, UT, and NM: 44% of customers qualify.**
+### Pilot Reward Pre-Approval to existing customers in CO, NV, TX, UT, and NM: 44% of customers qualify.
 
 Client: Bear Down Bank.    For: Jordan Ellis, VP of Card Growth.     Decision: Which customer group should get the pilot rewards mailing at a 670 FICO cutoff.
 
@@ -40,7 +40,7 @@ Built with: Tableau, Excel
 
 [View the interactive dashboard on Tableau Public](https://public.tableau.com/views/BearDownBankPre-ApprovalQualification/ExploratoryDashboard?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
-**Rebranded a public IMDb dashboard and family-friendly package analysis.**
+### Rebranded a public IMDb dashboard and family-friendly package analysis.
 
 Client: IMDb   For: Alicia Grant, Manager of Advertiser Partnerships   Decision: Whether to launch a family-friendly package for brands that avoid R-rated content. 
 
