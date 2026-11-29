@@ -1,6 +1,6 @@
 # Lauren Benner - Data & Technology Consulting Portfolio
 
-About Me
+## About Me
 
 **Upcoming Technology Consultant | Finance & Business Analytics Major at the University of Arizona**
 
@@ -48,7 +48,7 @@ Recommendation: Launch the family-friendly package: G, PG, and PG-13 movies earn
 
 Built with: Tableau, Excel
 
-[View the intercative dashboard on Tableau Public](https://public.tableau.com/app/profile/lauren.benner/viz/IMDbBrandStandardApplication-LaurenBenner/DataMoviesIMDBDashboard)
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/lauren.benner/viz/IMDbBrandStandardApplication-LaurenBenner/DataMoviesIMDBDashboard)
 
 ## More Work
 
