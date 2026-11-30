@@ -18,7 +18,7 @@ Recommendation: Automate manual work on self-serve accounts to reduce costs and 
 
 Built with: Tableau, Excel
 
-[View the interactive dashboard on Tableau Public](https://public.tableau.com/views/SouthwestOfficeSolutionsAccountDataAnalysisFY26/AppliedChart?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/views/SouthwestOfficeSolutionsAccountDataAnalysisFY26/AccountPortfolioDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 ### Replace 440 non-contactless cards early: $3,520 to get ahead of the renewal wave.
 
