@@ -42,13 +42,13 @@ I'm a senior at the University of Arizona, double majoring in Finance and Busine
 
 ## More Work
 
-- **IMDb Brand Standard Application: Rebranded a public IMDb dashboard and recommended launching a family-friendly package, since G, PG, and PG-13 movies out-vote R-rated movies every year since 2000.** [Dashboard](https://public.tableau.com/app/profile/lauren.benner/viz/IMDbBrandStandardApplication-LaurenBenner/DataMoviesIMDBDashboard)
+- **IMDb Brand Standard Application:** Rebranded a public IMDb dashboard and recommended launching a family-friendly package, since G, PG, and PG-13 movies out-vote R-rated movies every year since 2000. [Dashboard](https://public.tableau.com/app/profile/lauren.benner/viz/IMDbBrandStandardApplication-LaurenBenner/DataMoviesIMDBDashboard)
 
-- **Southwest Office Solutions Margin Recovery: Which single product subcategory should Southwest Office Solutions commit its one-time margin recovery plan to.** [Dashboard](https://public.tableau.com/views/SouthwestOfficeSolutions_MarginAnalysis_LaurenBenner/ExploratoryDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+- **Southwest Office Solutions Margin Recovery:** Which single product subcategory should Southwest Office Solutions commit its one-time margin recovery plan to. [Dashboard](https://public.tableau.com/views/SouthwestOfficeSolutions_MarginAnalysis_LaurenBenner/ExploratoryDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
-- **Adobe Express Work Sample: Infographic recommending Bear Down Bank replace 440 cards early.**[PDF](https://github.com/laurenbenner/bnan430-portfolio/blob/main/adobe/benner-data-storytelling.pdf) [Adobe Express](https://new.express.adobe.com/publishedV2/urn:aaid:sc:VA6C2:452978ad-f2e7-5f63-a795-3b158f247238?promoid=Y69SGM5H&sdid=C4SZ2FYJ&mv=other)
+- **Adobe Express Work Sample:** Infographic recommending Bear Down Bank replace 440 cards early. [PDF](https://github.com/laurenbenner/bnan430-portfolio/blob/main/adobe/benner-data-storytelling.pdf) [Adobe Express](https://new.express.adobe.com/publishedV2/urn:aaid:sc:VA6C2:452978ad-f2e7-5f63-a795-3b158f247238?promoid=Y69SGM5H&sdid=C4SZ2FYJ&mv=other)
 
-- **Adobe Express Product Pitch: Pitch deck for the $3,520 batch and a six-week first phase.**[PDF](https://github.com/laurenbenner/bnan430-portfolio/blob/main/adobe/benner-product-pitch.pdf) [Adobe Express](https://new.express.adobe.com/publishedV2/urn:aaid:sc:VA6C2:082de78d-55f2-5f69-94fa-9e87f8daa7b0?promoid=Y69SGM5H&sdid=C4SZ2FYJ&mv=other)
+- **Adobe Express Product Pitch:** Pitch deck for the $3,520 batch and a six-week first phase.[PDF](https://github.com/laurenbenner/bnan430-portfolio/blob/main/adobe/benner-product-pitch.pdf) [Adobe Express](https://new.express.adobe.com/publishedV2/urn:aaid:sc:VA6C2:082de78d-55f2-5f69-94fa-9e87f8daa7b0?promoid=Y69SGM5H&sdid=C4SZ2FYJ&mv=other)
 
 ## Training and Credentials
 
