@@ -6,7 +6,7 @@
 
 I'm a senior at the University of Arizona, double majoring in Finance and Business Analytics, and I'm joining Protiviti full-time in their technology consulting practice. I appreciate pulling insights from business data and turning it into a clear recommendation for someone to act on. This portfolio shows work in Tableau, Power BI, Excel, and Adobe Express.
 
-[Tableau Public](https://public.tableau.com/app/profile/lauren.benner) | [LinkedIn](www.linkedin.com/in/lauren-benner223)
+[Tableau Public](https://public.tableau.com/app/profile/lauren.benner) | [LinkedIn](https://www.linkedin.com/in/lauren-benner223)
 
 ## Featured Work 
 
