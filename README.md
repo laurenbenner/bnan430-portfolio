@@ -52,7 +52,7 @@ I'm a senior at the University of Arizona, double majoring in Finance and Busine
 
 ## Training and Credentials
 
-- **DataCamp Power BI: Introduction to Power BI, DAX in Power BI, Data Visualization in Power BI.** [Power BI story](https://public.tableau.com/views/PowerBITrainingsandCertificates/PowerBIStory?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+- **DataCamp Power BI:** Introduction to Power BI, DAX in Power BI, Data Visualization in Power BI. [Power BI story](https://public.tableau.com/views/PowerBITrainingsandCertificates/PowerBIStory?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 - **Adobe Trainings and Badges:** [Adobe folder](https://github.com/laurenbenner/bnan430-portfolio/tree/main/adobe)
 
 ## How I Use AI
